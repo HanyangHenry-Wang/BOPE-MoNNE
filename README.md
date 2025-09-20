@@ -1,5 +1,6 @@
 # Bayesian Optimization with Preference Exploration using a Monotonic Neural Network Ensemble (BOPE-MoNNE)
-
+[![arXiv](https://img.shields.io/badge/📄_arXiv-2501.18792-b31b1b.svg)](https://arxiv.org/abs/2501.18792)
+[![NeurIPS](https://img.shields.io/badge/🎓_NeurIPS-2025-blue.svg)](https://neurips.cc/Conferences/2025)
 ## Introduction 
 Many real-world black-box optimization problems have multiple conflicting ob-
 jectives. Rather than attempting to approximate the entire set of Pareto-optimal
